@@ -1,0 +1,49 @@
+/* 1. Global Page Styles */
+body {
+    background-color: #faf7f2; /* Creamy background */
+    color: #4a3728;           /* Dark chocolate font color */
+    font-family: 'Georgia', serif; /* Classic font family */
+    margin: 0;
+    padding: 0;
+}
+
+/* 2. Header Style (Div 1) */
+.header-div {
+    text-align: center;
+    padding: 40px;
+    background-color: #ffffff;
+    border-bottom: 2px solid #d8c3a5;
+}
+
+/* 3. Recipe Content Style (Div 2) */
+.recipe-div {
+    max-width: 700px;
+    margin: 30px auto;
+    padding: 20px;
+    background-color: #fff;
+    box-shadow: 5px 5px 15px rgba(0,0,0,0.05);
+}
+
+/* 4. Data Section Style (Div 3) */
+.data-div {
+    text-align: center;
+    padding: 50px;
+    background-color: #eae7dc;
+}
+
+/* General Image and Video styling */
+img, .video-wrapper iframe {
+    max-width: 100%;
+    border-radius: 4px;
+    margin-top: 15px;
+}
+
+nav {
+    padding: 10px;
+    background: #4a3728;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+}
